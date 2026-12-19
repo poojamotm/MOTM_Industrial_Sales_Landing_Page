@@ -200,6 +200,15 @@
   f.up.addEventListener('input', function () { f.upR.value = f.up.value; });
   f.upR.addEventListener('input', function () { f.up.value = f.upR.value; calc(); });
 
+  // Calculate button / Enter key: same live calc, then bring the results into view with a brief highlight
+  $('#calcForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    calc();
+    var o = $('.calc__out');
+    o.classList.toggle('is-fresh', false); void o.offsetWidth; o.classList.toggle('is-fresh', true);
+    o.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'nearest' });
+  });
+
   $$('#scenTable tbody tr').forEach(function (tr) {
     function load() {
       f.turn.value = 10; f.mar.value = 20; f.fee.value = 60000;
@@ -308,7 +317,7 @@
       var r = hv.getBoundingClientRect();
       var x = (e.clientX - (r.left + r.width / 2)) / window.innerWidth;
       var y = (e.clientY - (r.top + r.height / 2)) / window.innerHeight;
-      hv.style.transform = 'perspective(900px) rotateY(' + (x * 12) + 'deg) rotateX(' + (-y * 12) + 'deg)';
+      hv.style.transform = 'perspective(900px) rotateY(' + (x * 4) + 'deg) rotateX(' + (-y * 4) + 'deg)';
     });
     hero.addEventListener('pointerleave', function () { hv.style.transform = ''; });
   }
