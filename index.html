@@ -334,63 +334,33 @@
     <section class="sec" id="investment">
       <div class="wrap">
         <header class="sec__head reveal">
-          <span class="illus">Pricing &amp; value</span>
-          <h2 class="h2x">What is the <span class="grad">investment?</span></h2>
+          <span class="illus">Growth calculator</span>
+          <h2 class="h2x">Model your <span class="grad">sales growth</span> upfront</h2>
         </header>
-        <div class="inv">
-        <div class="price reveal">
-          <h3 class="price__big">Managed industrial sales capability from <b>₹60,000</b> <span>per month.</span></h3>
-          <p>Instead of investing separately in recruitment, research, acquisition, management and specialist resources, access a coordinated sales capability through one engagement.</p>
-          <!-- visual summary of the table rows below; the table carries the data for screen readers -->
-          <div class="split-bar" aria-hidden="true">
-            <div class="split-bar__top"><span>Incremental monthly contribution</span><b>₹1 lakh</b></div>
-            <div class="split-bar__track"><i class="split-bar__fee"></i><i class="split-bar__net"></i></div>
-            <div class="split-bar__key">
-              <span><i class="k k--fee"></i>Monthly engagement <b>₹60,000</b></span>
-              <span><i class="k k--net"></i>Contribution after engagement fee <b>₹40,000/month</b></span>
-            </div>
-          </div>
-        </div>
-
-        <div class="econ reveal">
-          <table class="etable">
-            <thead><tr><th scope="col">Financial parameter</th><th scope="col">Illustrative example</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">Monthly engagement</th><td>₹60,000</td></tr>
-              <tr><th scope="row">Annual engagement</th><td>₹7.2 lakh</td></tr>
-              <tr><th scope="row">Incremental monthly revenue</th><td>₹5 lakh</td></tr>
-              <tr><th scope="row">Contribution margin</th><td>20%</td></tr>
-              <tr><th scope="row">Incremental monthly contribution</th><td>₹1 lakh</td></tr>
-              <tr class="hl"><th scope="row">Contribution after engagement fee</th><td>₹40,000/month</td></tr>
-              <tr class="hl"><th scope="row">Annual contribution after fee</th><td>₹4.8 lakh</td></tr>
-              <tr class="be"><th scope="row">Monthly revenue required to cover fee</th><td>₹3 lakh</td></tr>
-            </tbody>
-          </table>
-        </div>
-        </div>
         <p class="control inv__q reveal">The question is not simply what a sales partnership costs. It is what additional sales capability could be worth to your business.</p>
 
         <!-- Calculator -->
         <div class="calc reveal" id="calculator">
           <div class="calc__head">
             <div class="calc__title">
-              <h3>Sales growth calculator</h3>
-              <span class="badge">Scenario</span>
+              <h3>Sales growth calculator <span class="calc__live">Live</span></h3>
+              <p class="calc__sub">Enter your numbers. Results update as you type.</p>
             </div>
-            <button type="button" class="btn btn--ghost btn--sm" id="calcReset">Reset to defaults</button>
+            <button type="button" class="calc__reset" id="calcReset"><span aria-hidden="true">↺</span> Reset</button>
           </div>
           <div class="calc__grid">
             <form class="calc__in" id="calcForm" novalidate>
-              <label class="fld"><span class="fld__l">Annual turnover (₹ crore)</span>
-                <span class="fld__box"><input type="number" id="cTurn" value="10" min="0" step="any" inputmode="decimal"><em aria-hidden="true">Cr</em></span>
+              <label class="fld"><span class="fld__l">Annual turnover</span>
+                <span class="fld__box fld__box--pre"><em aria-hidden="true">₹</em><input type="number" id="cTurn" value="10" min="0" step="any" inputmode="decimal"><em aria-hidden="true">Crore</em></span>
               </label>
-              <label class="fld"><span class="fld__l">Contribution margin (%)</span>
+              <label class="fld"><span class="fld__l">Contribution margin</span>
                 <span class="fld__box"><input type="number" id="cMargin" value="20" min="0" step="any" inputmode="decimal"><em aria-hidden="true">%</em></span>
               </label>
-              <label class="fld"><span class="fld__l">Monthly engagement fee (₹)</span>
-                <span class="fld__box fld__box--pre"><em aria-hidden="true">₹</em><input type="number" id="cFee" value="60000" min="0" step="any" inputmode="decimal"></span>
+              <label class="fld"><span class="fld__l">Monthly engagement fee</span>
+                <span class="fld__box fld__box--pre"><em aria-hidden="true">₹</em><input type="number" id="cFee" value="60000" min="0" step="any" inputmode="decimal"><em aria-hidden="true">/ month</em></span>
+                <small class="fld__hint">Plans start from ₹60,000 per month</small>
               </label>
-              <label class="fld"><span class="fld__l">Assumed revenue uplift (%)</span>
+              <label class="fld"><span class="fld__l">Assumed revenue uplift</span>
                 <span class="fld__box"><input type="number" id="cUplift" value="6" min="0" step="any" inputmode="decimal"><em aria-hidden="true">%</em></span>
                 <input type="range" id="cUpliftR" min="0" max="25" step="0.5" value="6" aria-label="Revenue uplift slider">
               </label>
@@ -398,31 +368,35 @@
                 <input type="range" id="cMonth" min="1" max="12" step="1" value="6" aria-label="Month">
               </label>
               <p class="calc__err fld--wide" id="calcErr" role="alert" hidden></p>
-              <button type="submit" class="btn btn--teal calc__go fld--wide">Calculate <span class="arr">→</span></button>
             </form>
-            <div class="calc__out" aria-live="polite">
-              <div class="out out--hl"><small>Annual contribution after fee</small><b id="oContrib">–</b></div>
-              <div class="out"><small>Monthly incremental revenue</small><b id="oMonthly">–</b></div>
-              <div class="out"><small>Annual incremental revenue</small><b id="oAnnual">–</b></div>
-              <div class="out"><small>Annual engagement fee</small><b id="oFee">–</b></div>
-              <div class="out"><small>Monthly break-even incremental revenue</small><b id="oBreak">–</b></div>
-              <div class="out out--wide"><small>Cumulative revenue at month <span id="oM">6</span></small><b id="oCum">–</b></div>
+            <div class="scen">
+              <p class="scen__t">Quick scenarios <span>₹10 Cr turnover · 20% margin · after-fee result</span></p>
+              <div class="scen__list" id="scenTable" role="group" aria-label="Quick scenarios: revenue uplift and annual contribution after fee">
+                <button type="button" class="sc" data-u="2" style="--w:.1"><b>2%</b><em class="neg">−₹3.2 L</em></button>
+                <button type="button" class="sc" data-u="5" style="--w:.25"><b>5%</b><em>₹2.8 L</em></button>
+                <button type="button" class="sc" data-u="6" style="--w:.3"><b>6%</b><em>₹4.8 L</em></button>
+                <button type="button" class="sc" data-u="10" style="--w:.5"><b>10%</b><em>₹12.8 L</em></button>
+                <button type="button" class="sc" data-u="15" style="--w:.75"><b>15%</b><em>₹22.8 L</em></button>
+                <button type="button" class="sc" data-u="20" style="--w:1"><b>20%</b><em>₹32.8 L</em></button>
+              </div>
             </div>
-          </div>
-          <div class="scen">
-            <p class="scen__t">Revenue uplift on ₹10 Cr <span>— select a row to load it into the calculator</span></p>
-            <div class="tscroll">
-              <table class="stable" id="scenTable">
-                <thead><tr><th scope="col">Revenue uplift on ₹10 Cr</th><th scope="col">Annual revenue</th><th scope="col">Annual contribution after fee (20% margin)</th></tr></thead>
-                <tbody>
-                  <tr tabindex="0" data-u="2"><td>2%</td><td>₹20 L</td><td class="neg">−₹3.2 L</td></tr>
-                  <tr tabindex="0" data-u="5"><td>5%</td><td>₹50 L</td><td>₹2.8 L</td></tr>
-                  <tr tabindex="0" data-u="6"><td>6%</td><td>₹60 L</td><td>₹4.8 L</td></tr>
-                  <tr tabindex="0" data-u="10"><td>10%</td><td>₹1 Cr</td><td>₹12.8 L</td></tr>
-                  <tr tabindex="0" data-u="15"><td>15%</td><td>₹1.5 Cr</td><td>₹22.8 L</td></tr>
-                  <tr tabindex="0" data-u="20"><td>20%</td><td>₹2 Cr</td><td>₹32.8 L</td></tr>
-                </tbody>
-              </table>
+            <div class="calc__out" aria-live="polite">
+              <div class="out out--hl">
+                <small>Annual contribution after fee</small>
+                <b id="oContrib">–</b>
+                <span class="out__chip out__chip--pos">Covers the fee</span>
+                <span class="out__chip out__chip--neg">Below break-even</span>
+              </div>
+              <div class="bev">
+                <div class="bev__top"><small>Monthly revenue vs. break-even</small><b id="oCover">–</b></div>
+                <div class="bev__bar" aria-hidden="true"><i></i></div>
+              </div>
+              <div class="out"><small>Monthly revenue</small><b id="oMonthly">–</b></div>
+              <div class="out out--acc"><small>Annual revenue</small><b id="oAnnual">–</b></div>
+              <div class="out"><small>Annual fee</small><b id="oFee">–</b></div>
+              <div class="out"><small>Break-even / month</small><b id="oBreak">–</b></div>
+              <div class="out out--wide"><small>Cumulative revenue by month <span id="oM">6</span></small><b id="oCum">–</b></div>
+              <a href="#assessment" class="out__cta">Validate with a free assessment <span aria-hidden="true">→</span></a>
             </div>
           </div>
           <p class="fine">Results are scenarios, not forecasts. Revenue is not profit, and no interest is added to revenue.</p>

@@ -146,9 +146,9 @@
   };
   var out = {
     monthly: $('#oMonthly'), annual: $('#oAnnual'), fee: $('#oFee'), contrib: $('#oContrib'),
-    brk: $('#oBreak'), cum: $('#oCum'), m: $('#oM'), mOut: $('#cMonthOut')
+    brk: $('#oBreak'), cum: $('#oCum'), m: $('#oM'), mOut: $('#cMonthOut'), cover: $('#oCover')
   };
-  var err = $('#calcErr');
+  var err = $('#calcErr'), panel = $('.calc__out');
   var defaults = { turn: 10, up: 6, mar: 20, fee: 60000, mon: 6 };
 
   function fillRange(el, v) {
@@ -174,6 +174,7 @@
     if (msgs.length && (isNaN(t) || isNaN(u) || isNaN(fee) || t < 0 || u < 0 || fee < 0 || isNaN(m) || m < 0)) {
       err.textContent = msgs[0]; err.hidden = false;
       Object.keys(out).forEach(function (k) { if (out[k].tagName === 'B') out[k].textContent = '–'; });
+      panel.dataset.state = ''; panel.style.setProperty('--cover', 0);
       return;
     }
     err.hidden = !msgs.length; err.textContent = msgs[0] || '';
@@ -181,18 +182,24 @@
     var annual = t * 1e7 * u / 100;
     var monthly = annual / 12;
     var contrib = annual * m / 100 - 12 * fee;
+    var be = marginOk ? fee / (m / 100) : NaN;
+    var cover = be > 0 ? monthly / be : NaN; // NaN when the fee or margin is 0: no break-even to compare against
 
     out.monthly.textContent = inr(monthly);
     out.annual.textContent = inr(annual);
     out.fee.textContent = inr(12 * fee);
     out.contrib.textContent = inr(contrib);
     out.contrib.classList.toggle('neg', contrib < 0);
-    out.brk.textContent = marginOk ? inr(fee / (m / 100)) : '–';
+    out.brk.textContent = marginOk ? inr(be) : '–';
+    out.cover.textContent = isNaN(cover) ? '–' : trim(cover, 1) + '×';
+    panel.style.setProperty('--cover', isNaN(cover) ? 0 : Math.min(cover / 2, 1)); // bar ends at 2× break-even
+    panel.dataset.state = contrib < 0 ? 'neg' : 'pos';
     out.cum.textContent = inr(monthly * mo);
 
-    // highlight matching scenario row
-    $$('#scenTable tbody tr').forEach(function (tr) {
-      tr.classList.toggle('is-active', parseFloat(tr.dataset.u) === u && t === 10 && m === 20 && fee === 60000);
+    // highlight matching scenario card
+    $$('#scenTable [data-u]').forEach(function (b) {
+      var on = parseFloat(b.dataset.u) === u && t === 10 && m === 20 && fee === 60000;
+      b.classList.toggle('is-active', on); b.setAttribute('aria-pressed', String(on));
     });
   }
 
@@ -200,24 +207,16 @@
   f.up.addEventListener('input', function () { f.upR.value = f.up.value; });
   f.upR.addEventListener('input', function () { f.up.value = f.upR.value; calc(); });
 
-  // Calculate button / Enter key: same live calc, then bring the results into view with a brief highlight
-  $('#calcForm').addEventListener('submit', function (e) {
-    e.preventDefault();
-    calc();
-    var o = $('.calc__out');
-    o.classList.toggle('is-fresh', false); void o.offsetWidth; o.classList.toggle('is-fresh', true);
-    o.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'nearest' });
-  });
+  $('#calcForm').addEventListener('submit', function (e) { e.preventDefault(); }); // results are live; never reload the page
 
-  $$('#scenTable tbody tr').forEach(function (tr) {
+  $$('#scenTable [data-u]').forEach(function (tr) {
     function load() {
       f.turn.value = 10; f.mar.value = 20; f.fee.value = 60000;
       f.up.value = tr.dataset.u; f.upR.value = tr.dataset.u;
       calc();
-      $('.calc__out').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'nearest' });
+      panel.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'nearest' });
     }
     tr.addEventListener('click', load);
-    tr.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); load(); } });
   });
 
   $('#calcReset').addEventListener('click', function () {
