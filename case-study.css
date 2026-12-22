@@ -188,6 +188,5 @@ mark.cs-mark{padding:0 .15em;border-radius:4px;background:#fbd2bd;color:inherit}
   .cs-banner{margin-bottom:32px;border-radius:18px}
   .cs-cta{border-radius:24px}
   .cs-cta .btn{width:100%;justify-content:space-between;white-space:normal;text-align:left}
-  .foot{padding-bottom:48px;margin-bottom:0}
 }
 @media (prefers-reduced-motion:reduce){.cs-card,.cs-feats li{transition:none}.cs-card:hover,.cs-feats li:hover{translate:none}}
