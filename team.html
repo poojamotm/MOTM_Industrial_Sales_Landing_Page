@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>One Team for Your Industrial Marketing and Sales — MOTM Technologies</title>
+  <meta name="description" content="Looking to hire a sales or marketing engineer? With MOTM Technologies, you get a whole team’s capabilities at an investment comparable to hiring one employee.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" type="image/png" sizes="192x192" href="images/favicon-motm-192.png">
+  <link rel="apple-touch-icon" href="images/favicon-motm-192.png">
+  <meta property="og:title" content="One Team for Your Industrial Marketing and Sales — MOTM Technologies">
+  <meta property="og:description" content="Looking to hire a sales or marketing engineer? With MOTM Technologies, you get a whole team’s capabilities at an investment comparable to hiring one employee.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Team page only; shared nav, buttons, hero and footer come from style.css */
+    .team-hero .hero__photo{aspect-ratio:16/11}
+    .team-hero .hero__lead{max-width:52ch}
+    .team-stats{list-style:none;display:inline-flex;flex-direction:column;gap:0;margin:26px 0 32px;padding:4px 20px;border-radius:16px;background:#fff;border:1px solid rgba(205,62,45,.16);box-shadow:0 16px 36px -28px rgba(26,26,26,.35);font-weight:600;font-size:.97rem;color:var(--ink)}
+    .team-stats li{display:flex;align-items:baseline;gap:.4em;padding:10px 0}
+    .team-stats li+li{border-top:1px solid var(--line)}
+    .team-stats b{font-size:1.5rem;font-weight:800;letter-spacing:-.03em;line-height:1;color:#cd3e2d}
+
+    .why{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center}
+    .why p{margin:0;padding:32px 34px;border-radius:24px;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);font-size:1.14rem;line-height:1.75;color:var(--muted);border-left:4px solid #cd3e2d}
+
+    .crew{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+    .crew__card{display:flex;flex-direction:column;overflow:hidden;margin:0;border-radius:22px;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);transition:translate .35s var(--ease),box-shadow .35s,border-color .35s}
+    .crew__card:hover{translate:0 -6px;box-shadow:var(--shadow-lg);border-color:rgba(205,62,45,.45)}
+    .crew__photo{aspect-ratio:4/5;overflow:hidden;background:#eee}
+    .crew__photo img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+    .crew__card:hover .crew__photo img{transform:scale(1.05)}
+    .crew__body{padding:22px 22px 26px}
+    .crew__body h3{margin:0 0 .35em;font-size:1.18rem;font-weight:700}
+    .crew__body h3::before{content:"";display:block;width:28px;height:3px;margin-bottom:14px;border-radius:3px;background:linear-gradient(90deg,#cd3e2d,#f0875a)}
+    .crew__body p{margin:0;color:var(--muted);font-size:.98rem;line-height:1.6}
+    .crew__abm{grid-column:1/-1;display:flex;align-items:center;gap:22px;padding:28px 32px;border-radius:22px;color:#fff;background:radial-gradient(500px circle at 0% 0%,rgba(205,62,45,.45),transparent 60%),#1a1a1a;box-shadow:var(--shadow)}
+    .crew__abm i{flex:none;display:grid;place-items:center;width:56px;height:56px;border-radius:16px;background:linear-gradient(135deg,#cd3e2d,#f0875a)}
+    .crew__abm svg{width:28px;height:28px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+    .crew__abm h3{margin:0 0 .2em;color:#fff;font-size:1.25rem;font-weight:700}
+    .crew__abm p{margin:0;color:rgba(255,255,255,.78)}
+    .crew__note{margin:28px 0 0;text-align:center;font-weight:600;color:var(--ink)}
+    .crew__note span{display:inline-block;padding:10px 22px;border-radius:999px;background:#f2e6e6;color:#932d1f}
+
+    .works{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center;padding:56px;border-radius:32px;background:radial-gradient(90% 80% at 10% 0%,#fff,#f2e6e6 70%);border:1px solid rgba(205,62,45,.14)}
+    .works .h2x{margin:0}
+    .works p{margin:0;font-size:1.14rem;line-height:1.75;color:var(--muted)}
+
+    .talk{position:relative;overflow:hidden;isolation:isolate;padding:72px 56px;border-radius:32px;text-align:center;color:rgba(255,255,255,.8);background:radial-gradient(700px circle at 50% 0%,rgba(205,62,45,.35),transparent 65%),#0e0e0e}
+    .sec .talk h2.h2x{max-width:24ch;margin:0 auto .5em;color:#fff}
+    .talk h2 .grad{background:linear-gradient(90deg,#e8704d,#f0a57a);-webkit-background-clip:text;background-clip:text}
+    .talk p{max-width:58ch;margin:0 auto 32px;font-size:1.12rem}
+    .talk__contact{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px 20px;margin-top:36px;padding-top:28px;border-top:1px solid rgba(255,255,255,.12);font-weight:600}
+    .talk__contact b{color:#fff}
+    .talk__contact a{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.18);color:#fff;text-decoration:none;transition:background .25s,border-color .25s}
+    .talk__contact a:hover{background:rgba(205,62,45,.25);border-color:#e8704d}
+    .talk__contact svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+    .talk a:focus-visible{outline-color:#e8704d}
+
+    @media (max-width:1080px){.crew{grid-template-columns:repeat(2,minmax(0,1fr))}.crew__photo{aspect-ratio:16/11}}
+    @media (max-width:900px){
+      .why,.works{grid-template-columns:1fr;gap:24px}
+      .works{padding:36px 28px}
+      .talk{padding:52px 28px}
+    }
+    @media (max-width:640px){
+      .crew{grid-template-columns:1fr}
+      .crew__abm{flex-direction:column;align-items:flex-start;padding:26px 22px}
+      .why p{padding:24px 22px;font-size:1.04rem}
+      .talk{padding:44px 18px;border-radius:24px}
+      .talk .btn{width:100%;justify-content:space-between;white-space:normal;text-align:left}
+      .foot{padding-bottom:48px;margin-bottom:0}
+    }
+    @media (prefers-reduced-motion:reduce){.crew__card,.crew__photo img{transition:none}.crew__card:hover{translate:none}.crew__card:hover .crew__photo img{transform:none}}
+  </style>
+</head>
+<body>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- NAV (same as index.html; section links point back to the landing page) -->
+  <header class="nav" id="nav">
+    <div class="wrap nav__in">
+      <a href="index.html" class="brand">
+        <img class="brand__logo" src="images/motm-logo.png" alt="" width="1020" height="749">
+        <span class="brand__text"><b><span class="brand__motm">MOTM</span> Technologies</b></span>
+      </a>
+      <nav class="nav__links" id="navLinks" aria-label="Primary">
+        <a href="index.html#how">How MOTM Helps</a>
+        <a href="index.html#experience">Experience</a>
+        <a href="index.html#case-studies">Case Studies</a>
+        <a href="index.html#engagement">Engagement</a>
+        <a href="team.html" class="is-active" aria-current="page">Team</a>
+        <a href="index.html#contact" class="btn btn--sm btn--teal nav__cta">Get in Touch</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero team-hero" id="top">
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <h1 class="reveal">One Team for Your <span class="grad">Industrial Marketing and Sales</span></h1>
+          <p class="hero__lead reveal">Looking to hire a sales or marketing engineer? With MOTM Technologies, you get a whole team’s capabilities at an investment comparable to hiring one employee.</p>
+          <ul class="team-stats reveal">
+            <li><b>150+</b> businesses supported</li>
+            <li>Domestic and international market capabilities</li>
+          </ul>
+          <div class="hero__cta reveal">
+            <a href="index.html#contact" class="btn btn--teal btn--lg">Discuss Your Marketing &amp; Sales Requirements <span class="arr">→</span></a>
+          </div>
+        </div>
+        <div class="hero__visual reveal">
+          <figure class="hero__photo">
+            <!-- Source: https://motm.tech/team-page/ (Stu-Team.webp) -->
+            <img src="images/team/team-overview.webp" alt="A team of marketing and sales professionals in discussion around a meeting table" width="1691" height="930" fetchpriority="high" decoding="async" onerror="this.hidden=true">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY A TEAM -->
+    <section class="sec" id="why">
+      <div class="wrap why">
+        <h2 class="h2x h2x--stack reveal">Why a Team, <span class="grad">Not Just One Hire</span></h2>
+        <p class="reveal">One good salesperson cannot easily research markets, build visibility, reach decision makers and follow up every quotation. And if that person leaves, momentum can go too. A coordinated team reduces that dependency.</p>
+      </div>
+    </section>
+
+    <!-- WHO WORKS ON YOUR GROWTH -->
+    <section class="sec" id="team" style="padding-top:0">
+      <div class="wrap">
+        <header class="sec__head reveal">
+          <h2 class="h2x">Who Works on <span class="grad">Your Growth</span></h2>
+        </header>
+        <!-- Images reused from https://motm.tech/team-page/ (Marketing.webp, Enginerring-Team.webp, Outrage-Tam-1.webp, Digital-Team-1.webp) -->
+        <div class="crew">
+          <article class="crew__card reveal">
+            <div class="crew__photo"><img src="images/team/marketing.webp" alt="Team members reviewing market reports and charts around a table" width="1106" height="1422" loading="lazy" decoding="async"></div>
+            <div class="crew__body"><h3>Market Research</h3><p>finds the right industries, companies and decision makers.</p></div>
+          </article>
+          <article class="crew__card reveal">
+            <div class="crew__photo"><img src="images/team/engineering.webp" alt="A team meeting around a conference table with laptops and a data display" width="736" height="946" loading="lazy" decoding="async"></div>
+            <div class="crew__body"><h3>Engineering</h3><p>understands your products and handles technical discussions.</p></div>
+          </article>
+          <article class="crew__card reveal">
+            <div class="crew__photo"><img src="images/team/outreach.webp" alt="Team members discussing documents, a laptop and a tablet around a table" width="1106" height="1422" loading="lazy" decoding="async"></div>
+            <div class="crew__body"><h3>Outreach</h3><p>connects through calls, email, LinkedIn, WhatsApp and field visits as needed.</p></div>
+          </article>
+          <article class="crew__card reveal">
+            <div class="crew__photo"><img src="images/team/digital.webp" alt="A team reviewing digital marketing performance on a large screen" width="1106" height="1422" loading="lazy" decoding="async"></div>
+            <div class="crew__body"><h3>Digital</h3><p>helps buyers discover and trust your business.</p></div>
+          </article>
+          <article class="crew__abm reveal">
+            <i aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></i>
+            <div><h3>ABM</h3><p>focuses on your high-value accounts.</p></div>
+          </article>
+        </div>
+        <p class="crew__note reveal"><span>The mix depends on your agreed scope.</span></p>
+      </div>
+    </section>
+
+    <!-- WORKS WITH YOUR TEAM -->
+    <section class="sec" id="works" style="padding-top:0">
+      <div class="wrap">
+        <div class="works reveal">
+          <h2 class="h2x">Works With <span class="grad">Your Team</span></h2>
+          <p>We plan around your goals, carry out the agreed activities and review progress with you. You keep control of pricing, technical approvals and commercial decisions.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TALK TO US -->
+    <section class="sec" id="talk" style="padding-top:0">
+      <div class="wrap">
+        <div class="talk reveal">
+          <h2 class="h2x">Before You Hire Your Next Sales Engineer, <span class="grad">Talk to Us</span></h2>
+          <p>Tell us whether you want to build a team, strengthen your current one or enter new markets.</p>
+          <a href="index.html#contact" class="btn btn--teal btn--lg">Discuss Your Marketing &amp; Sales Requirements <span class="arr">→</span></a>
+          <div class="talk__contact">
+            <b>Contact:</b>
+            <a href="mailto:hello@motm.tech"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>hello@motm.tech</a>
+            <a href="tel:+918885831688"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.4 1.8.7 2.7a2 2 0 01-.5 2.1L8 9.8a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.7.7a2 2 0 011.7 2z"/></svg>+91 8885831688</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot__in">
+      <a href="index.html" class="foot__logo" aria-label="MOTM Technologies — home">
+        <img src="images/motm-logo.png" alt="MOTM Technologies" width="1020" height="749" loading="lazy">
+      </a>
+      <nav class="foot__nav" aria-label="Footer">
+        <ul>
+          <li><a href="index.html#how">How MOTM Helps</a></li>
+          <li><a href="index.html#experience">Experience</a></li>
+          <li><a href="index.html#engagement">Engagement</a></li>
+          <li><a href="team.html" aria-current="page">Team</a></li>
+          <li><a href="index.html#contact">Get in Touch</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+  /* Team page: nav state, mobile menu, progress bar, reveal on scroll. script.js is not used here because it expects the landing page's form and sticky CTA. */
+  (function () {
+    var nav = document.getElementById('nav'), burger = document.getElementById('burger'),
+        links = document.getElementById('navLinks'), bar = document.getElementById('progress');
+    function onScroll() {
+      var y = window.scrollY, h = document.documentElement.scrollHeight - innerHeight;
+      nav.classList.toggle('is-solid', y > 40);
+      bar.style.width = (h > 0 ? y / h * 100 : 0) + '%';
+    }
+    addEventListener('scroll', onScroll, { passive: true }); onScroll();
+    function setMenu(open) {
+      links.classList.toggle('open', open); nav.classList.toggle('menu-open', open);
+      burger.setAttribute('aria-expanded', String(open));
+      burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    }
+    burger.addEventListener('click', function () { setMenu(!links.classList.contains('open')); });
+    links.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setMenu(false); });
+
+    var els = document.querySelectorAll('.reveal');
+    document.querySelectorAll('.crew .reveal').forEach(function (el, i) { el.style.setProperty('--d', (i * 0.08) + 's'); });
+    if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      var io = new IntersectionObserver(function (en) {
+        en.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+      }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+      els.forEach(function (el) { io.observe(el); });
+    } else els.forEach(function (el) { el.classList.add('in'); });
+  })();
+  </script>
+</body>
+</html>
