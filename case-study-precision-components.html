@@ -12,7 +12,7 @@
   <meta property="og:type" content="article">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Urbanist:wght@700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="case-study.css">
 </head>
@@ -53,25 +53,20 @@
 
     <!-- Page 2 -->
     <section class="sec">
-      <div class="wrap">
-        <p class="cs-eyebrow reveal">Manufacturing Excellence</p>
-        <h2 class="h2x reveal">The Company <span class="grad">Profile</span></h2>
-        <div class="cs-split" style="align-items:start">
-          <div class="cs-card cs-card--feature reveal">
-            <h3>Industry Focus</h3>
-            <p style="margin-bottom:12px">Precision Manufacturing / OEM Components</p>
-            <dl>
-              <div><dt>Headquarters:</dt> <dd>India</dd></div>
-              <div><dt>Company Size:</dt> <dd>Mid-sized manufacturing organization</dd></div>
-              <div><dt>Years in Business:</dt> <dd>10+ years</dd></div>
-            </dl>
-          </div>
-          <div class="cs-text reveal">
-            <h3 class="cs-sub" style="margin-top:0">Core Business Model</h3>
-            <p>This company manufactures precision-machined small components supplied directly to Tier-1 suppliers and OEMs. The business operates under stringent global MNC quality and compliance standards, navigating complex sales cycles that typically span 6 to 18 months.</p>
-            <p>Before partnering with MOTM, growth was largely relationship-driven, with limited proactive market penetration and minimal structured outbound activity.</p>
-          </div>
+      <div class="wrap cs-profile">
+        <div class="cs-text reveal">
+          <p class="cs-eyebrow">Manufacturing Excellence</p>
+          <h2 class="h2x">The Company <span class="grad">Profile</span></h2>
+          <h3 class="cs-sub">Core Business Model</h3>
+          <p>This company manufactures precision-machined small components supplied directly to Tier-1 suppliers and OEMs. The business operates under stringent global MNC quality and compliance standards, navigating complex sales cycles that typically span 6 to 18 months.</p>
+          <p>Before partnering with MOTM, growth was largely relationship-driven, with limited proactive market penetration and minimal structured outbound activity.</p>
         </div>
+        <dl class="cs-facts reveal">
+          <div><dt><span class="cs-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.5"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></svg></span>Industry Focus</dt><dd>Precision Manufacturing / OEM Components</dd></div>
+          <div><dt><span class="cs-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5a7 7 0 10-14 0C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>Headquarters</dt><dd>India</dd></div>
+          <div><dt><span class="cs-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 21V10l6 4v-4l6 4V4h6v17z"/><path d="M8 17.5h1M13 17.5h1"/></svg></span>Company Size</dt><dd>Mid-sized manufacturing organization</dd></div>
+          <div><dt><span class="cs-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span>Years in Business</dt><dd>10+ years</dd></div>
+        </dl>
       </div>
     </section>
 
@@ -106,14 +101,17 @@
     <!-- Page 5 -->
     <section class="sec sec--white">
       <div class="wrap">
-        <h2 class="h2x reveal">The Core <span class="grad">Issue</span></h2>
-        <div class="cs-split">
-          <figure class="cs-media cs-media--square reveal"><img src="images/case-studies/oem/core-issue.webp" alt="Industrial machinery with interlocking steel gears" width="689" height="689" loading="lazy"></figure>
-          <div class="cs-text reveal">
-            <blockquote class="cs-quote" style="margin-top:20px"><p>The fundamental challenge wasn’t demand—it was the absence of a structured growth engine capable of systematically converting market opportunity into revenue, especially while operating with a premium pricing model.</p></blockquote>
-            <p>The company possessed strong manufacturing capabilities, global quality certifications, and satisfied customers. However, premium pricing meant OEM buyers required clearer value justification, stronger credibility, and consistent engagement with senior decision-makers. What the company lacked was a disciplined, repeatable system for reaching the right OEM prospects, engaging decision-makers effectively, and managing long, high-stakes sales cycles with precision.</p>
-            <p>As a result, growth was fragmented across geographies and heavily dependent on founder-led relationships. Without scalable sales infrastructure, the business struggled to consistently position, defend, and scale its premium pricing across new OEM accounts.</p>
+        <div class="cs-issue reveal">
+          <div class="cs-issue__text">
+            <h2 class="h2x">The Core <span class="grad">Issue</span></h2>
+            <p>The fundamental challenge wasn’t demand—it was <em>the absence of a structured growth engine</em> capable of systematically converting market opportunity into revenue, especially while operating with a premium pricing model.</p>
           </div>
+          <figure><img src="images/case-studies/oem/core-issue.webp" alt="Industrial machinery with interlocking steel gears" width="689" height="689" loading="lazy"></figure>
+        </div>
+        <div class="cs-issue__why">
+          <div class="reveal"><h3>The Situation</h3><p>The company possessed strong manufacturing capabilities, global quality certifications, and satisfied customers. However, premium pricing meant OEM buyers required clearer value justification, stronger credibility, and consistent engagement with senior decision-makers.</p></div>
+          <div class="reveal" style="--d:0.08s"><h3>What Was Missing</h3><p>What the company lacked was a disciplined, repeatable system for reaching the right OEM prospects, engaging decision-makers effectively, and managing long, high-stakes sales cycles with precision.</p></div>
+          <div class="reveal" style="--d:0.16s"><h3>The Result</h3><p>As a result, growth was fragmented across geographies and heavily dependent on founder-led relationships. Without scalable sales infrastructure, the business struggled to consistently position, defend, and scale its premium pricing across new OEM accounts.</p></div>
         </div>
       </div>
     </section>
@@ -121,31 +119,43 @@
     <!-- Page 6 -->
     <section class="sec">
       <div class="wrap">
-        <figure class="cs-banner reveal"><img src="images/case-studies/oem/why.webp" alt="Two teams facing each other across a boardroom table in discussion" width="1999" height="271" loading="lazy"></figure>
-        <p class="cs-eyebrow reveal">Strategic Partnership</p>
-        <h2 class="h2x reveal">Why They <span class="grad">Chose MOTM</span></h2>
-        <p class="cs-lead reveal">The company approached MOTM to solve execution and scale challenges, not marketing optics. They needed a strategic partner who understood the unique realities of OEM sales.</p>
-        <ol class="cs-grid cs-grid--2 cs-num">
-          <li class="cs-card"><b>1</b><h3>Pan-India OEM Outreach</h3><p>Consistent, systematic outreach to OEM prospects across all major manufacturing regions in India</p></li>
-          <li class="cs-card"><b>2</b><h3>Decision-Maker Access</h3><p>Direct connections to purchase managers and engineering decision-makers who control approval processes</p></li>
-          <li class="cs-card"><b>3</b><h3>Disciplined Follow-Up</h3><p>A structured system designed specifically for managing 6-18 month sales cycles with precision</p></li>
-          <li class="cs-card"><b>4</b><h3>Sustainable Growth Path</h3><p>A clear roadmap to multi-year revenue scale beyond founder relationships and referrals</p></li>
-        </ol>
+        <div class="cs-why__head reveal">
+          <div>
+            <p class="cs-eyebrow">Strategic Partnership</p>
+            <h2 class="h2x">Why They <span class="grad">Chose MOTM</span></h2>
+          </div>
+          <p class="cs-lead">The company approached MOTM to solve execution and scale challenges, not marketing optics. They needed a strategic partner who understood the unique realities of OEM sales.</p>
+        </div>
+        <div class="cs-why cs-why--wide reveal">
+          <figure><img src="images/case-studies/oem/why.webp" alt="Two teams facing each other across a boardroom table in discussion" width="1999" height="271" loading="lazy"></figure>
+          <ul>
+            <li><span class="cs-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5a7 7 0 10-14 0C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><div><h3>Pan-India OEM Outreach</h3><p>Consistent, systematic outreach to OEM prospects across all major manufacturing regions in India</p></div></li>
+            <li><span class="cs-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0113 0"/><path d="M16 11l2 2 4-4"/></svg></span><div><h3>Decision-Maker Access</h3><p>Direct connections to purchase managers and engineering decision-makers who control approval processes</p></div></li>
+            <li><span class="cs-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="M9 15.5l2 2 4-4"/></svg></span><div><h3>Disciplined Follow-Up</h3><p>A structured system designed specifically for managing 6-18 month sales cycles with precision</p></div></li>
+            <li><span class="cs-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span><div><h3>Sustainable Growth Path</h3><p>A clear roadmap to multi-year revenue scale beyond founder relationships and referrals</p></div></li>
+          </ul>
+        </div>
       </div>
     </section>
 
     <!-- Page 7 -->
     <section class="sec sec--white">
       <div class="wrap">
-        <figure class="cs-banner reveal"><img src="images/case-studies/oem/solution.webp" alt="Sales team members with headsets working at multi-monitor call dashboards" width="1999" height="333" loading="lazy"></figure>
-        <h2 class="h2x reveal">The MOTM <span class="grad">Solution</span></h2>
-        <p class="cs-lead reveal">MOTM designed and implemented a full-cycle outbound growth system engineered specifically for the realities of OEM sales. This wasn't a campaign—it was a comprehensive sales infrastructure build.</p>
-        <div class="cs-grid">
-          <div class="cs-card"><h3>80% expansion in addressable Target OEM coverage</h3><p>A comprehensive database of qualified OEM companies built and continuously updated</p></div>
-          <div class="cs-card"><h3>80% increase in decision-maker access</h3><p>Identified and profiled key stakeholders in purchasing and engineering functions</p></div>
-          <div class="cs-card"><h3>Structured multi-touch follow-up cadence per account</h3><p>Multi-channel engagement strategy ensuring consistent presence throughout long cycles</p></div>
+        <div class="cs-solve">
+          <div class="cs-solve__intro reveal">
+            <h2 class="h2x">The MOTM <span class="grad">Solution</span></h2>
+            <p class="cs-lead">MOTM designed and implemented a full-cycle outbound growth system engineered specifically for the realities of OEM sales. This wasn't a campaign—it was a comprehensive sales infrastructure build.</p>
+            <figure><img src="images/case-studies/oem/solution.webp" alt="Sales team members with headsets working at multi-monitor call dashboards" width="1999" height="333" loading="lazy"></figure>
+          </div>
+          <div class="cs-solve__main reveal">
+            <ul>
+              <li><strong>80%</strong><div><h3>Expansion in addressable Target OEM coverage</h3><p>A comprehensive database of qualified OEM companies built and continuously updated</p></div></li>
+              <li><strong>80%</strong><div><h3>Increase in decision-maker access</h3><p>Identified and profiled key stakeholders in purchasing and engineering functions</p></div></li>
+              <li><span class="cs-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12.5h5"/></svg></span><div><h3>Structured multi-touch follow-up cadence per account</h3><p>Multi-channel engagement strategy ensuring consistent presence throughout long cycles</p></div></li>
+            </ul>
+            <p class="cs-solve__end">The execution model was system-driven rather than person-driven, creating a sustainable foundation for continuous, multi-year outreach rather than sporadic campaign activity.</p>
+          </div>
         </div>
-        <p class="cs-lead reveal" style="margin:36px 0 0">The execution model was system-driven rather than person-driven, creating a sustainable foundation for continuous, multi-year outreach rather than sporadic campaign activity.</p>
       </div>
     </section>
 
@@ -153,24 +163,20 @@
     <section class="sec">
       <div class="wrap">
         <h2 class="h2x reveal">Execution Framework <span class="grad">and Tools</span></h2>
-        <div class="cs-split" style="align-items:start">
-          <div class="reveal">
-            <h3 class="cs-sub">Systematic Approach</h3>
-            <ol class="cs-steps">
-              <li><span>01</span><h3>Account-Based Targeting</h3><p>Precision targeting of OEM and Tier-1 supplier accounts based on fit and potential</p></li>
-              <li><span>02</span><h3>Multi-Channel Coordination</h3><p>Synchronized calling and email outreach designed to maximize decision-maker engagement</p></li>
-              <li><span>03</span><h3>Long-Cycle Tracking</h3><p>Sophisticated follow-up systems built for 6-18 month sales processes</p></li>
-              <li><span>04</span><h3>Pipeline Visibility</h3><p>CRM integration providing real-time insight into opportunity progression and health</p></li>
-              <li><span>05</span><h3>Continuous Optimization</h3><p>Weekly execution reviews and market feedback loops driving ongoing improvement</p></li>
-            </ol>
-          </div>
-          <div class="reveal">
-            <h3 class="cs-sub">Strategic Focus</h3>
-            <div class="cs-text">
-              <p>MOTM maintained relentless focus on pipeline creation rather than vanity metrics. Every activity was designed to generate qualified OEM discussions that could progress through approval cycles and convert into long-term supply relationships.</p>
-              <p>The approach recognized that in OEM sales, success comes from systematic execution over extended periods, not short-term campaign wins.</p>
-            </div>
-            <figure class="cs-media cs-media--square" style="margin-top:28px"><img src="images/case-studies/oem/framework.webp" alt="A team in a glass-walled meeting room reviewing performance figures" width="591" height="591" loading="lazy"></figure>
+        <h3 class="cs-sub reveal">Systematic Approach</h3>
+        <ol class="cs-flow reveal">
+          <li><span aria-hidden="true">01</span><div><h4>Account-Based Targeting</h4><p>Precision targeting of OEM and Tier-1 supplier accounts based on fit and potential</p></div></li>
+          <li><span aria-hidden="true">02</span><div><h4>Multi-Channel Coordination</h4><p>Synchronized calling and email outreach designed to maximize decision-maker engagement</p></div></li>
+          <li><span aria-hidden="true">03</span><div><h4>Long-Cycle Tracking</h4><p>Sophisticated follow-up systems built for 6-18 month sales processes</p></div></li>
+          <li><span aria-hidden="true">04</span><div><h4>Pipeline Visibility</h4><p>CRM integration providing real-time insight into opportunity progression and health</p></div></li>
+          <li><span aria-hidden="true">05</span><div><h4>Continuous Optimization</h4><p>Weekly execution reviews and market feedback loops driving ongoing improvement</p></div></li>
+        </ol>
+        <div class="cs-why cs-focus reveal">
+          <figure><img src="images/case-studies/oem/framework.webp" alt="A team in a glass-walled meeting room reviewing performance figures" width="591" height="591" loading="lazy"></figure>
+          <div class="cs-focus__text">
+            <h3>Strategic Focus</h3>
+            <p>MOTM maintained relentless focus on pipeline creation rather than vanity metrics. Every activity was designed to generate qualified OEM discussions that could progress through approval cycles and convert into long-term supply relationships.</p>
+            <p>The approach recognized that in OEM sales, success comes from systematic execution over extended periods, not short-term campaign wins.</p>
           </div>
         </div>
       </div>
@@ -238,13 +244,15 @@
     <!-- Page 13 -->
     <section class="sec sec--white">
       <div class="wrap">
-        <figure class="cs-banner reveal"><img src="images/case-studies/oem/core-truth.webp" alt="A modern industrial facility with solar panels, rooftop gardens and process equipment" width="1999" height="322" loading="lazy"></figure>
-        <h2 class="h2x reveal">The Core <span class="grad">Truth</span></h2>
-        <p class="cs-statement reveal">Manufacturing growth does not scale through effort. It scales through systems.</p>
-        <div class="cs-text reveal" style="max-width:80ch">
-          <p>This principle drives every successful manufacturing growth story. Individual effort, strong relationships, and technical excellence are necessary but insufficient for sustainable scale.</p>
-          <p>What separates companies that plateau from slow, effort-led growth to structured, predictable growth is the presence of systematic sales infrastructure—repeatable processes, disciplined execution, and pipeline visibility that creates predictable growth.</p>
-          <p>MOTM helped this precision manufacturer make that transition from relationship-led sales to a structured growth engine capable of supporting their current predictable, systematic growth and enabling future expansion.</p>
+        <div class="cs-truth">
+          <h2 class="h2x reveal">The Core <span class="grad">Truth</span></h2>
+          <p class="cs-truth__line reveal">Manufacturing growth does not scale through effort. <strong>It scales through systems.</strong></p>
+          <figure class="reveal"><img src="images/case-studies/oem/core-truth.webp" alt="A modern industrial facility with solar panels, rooftop gardens and process equipment" width="1999" height="322" loading="lazy"></figure>
+          <div class="cs-truth__why reveal">
+            <p>This principle drives every successful manufacturing growth story. Individual effort, strong relationships, and technical excellence are necessary but insufficient for sustainable scale.</p>
+            <p>What separates companies that plateau from slow, effort-led growth to structured, predictable growth is the presence of systematic sales infrastructure—repeatable processes, disciplined execution, and pipeline visibility that creates predictable growth.</p>
+            <p>MOTM helped this precision manufacturer make that transition from relationship-led sales to a structured growth engine capable of supporting their current predictable, systematic growth and enabling future expansion.</p>
+          </div>
         </div>
       </div>
     </section>

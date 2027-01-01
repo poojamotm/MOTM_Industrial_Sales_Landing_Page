@@ -12,7 +12,7 @@
   <meta property="og:type" content="article">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Urbanist:wght@700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="case-study.css">
 </head>
@@ -74,21 +74,21 @@
     <!-- Page 3 -->
     <section class="sec sec--white">
       <div class="wrap">
-        <div class="cs-split cs-split--media-right">
-          <figure class="cs-media cs-media--tall reveal"><img src="images/case-studies/steel/challenge.webp" alt="A sales performance dashboard on a monitor showing falling trend lines" width="749" height="1124" loading="lazy"></figure>
-          <div class="cs-text reveal">
-            <h2 class="h2x">The Challenge: <span class="grad">Operating Without a Sales System</span></h2>
+        <h2 class="h2x h2x--stack reveal">The Challenge: <span class="grad">Operating Without a Sales System</span></h2>
+        <div class="cs-gap reveal">
+          <div class="cs-text">
             <p>With over 30 years of industry experience, the business began facing a growth roadblock driven by market saturation and increasing competitive pressure. Constantly changing procurement teams made it difficult to maintain relationship continuity, while the absence of an accurate and structured follow-up system led to inconsistent engagement and missed opportunities.</p>
             <p>As a result, customer acquisition became unpredictable and reactive, making revenue forecasting nearly impossible. The sales approach lacked structure, forcing the owner into daily firefighting mode instead of focusing on strategic growth.</p>
           </div>
+          <figure><img src="images/case-studies/steel/challenge.webp" alt="A sales performance dashboard on a monitor showing falling trend lines" width="749" height="1124" loading="lazy"></figure>
         </div>
-        <div class="cs-grid cs-grid--3" style="margin-top:40px">
-          <div class="cs-card"><h3>Customer Acquisition</h3><p>Average 15% conversion rate</p></div>
-          <div class="cs-card"><h3>Sales Pressure</h3><p>Sales target attainment averaged 60%</p></div>
-          <div class="cs-card"><h3>Recurring Customers</h3><p>Repeat business rate below 20%</p></div>
-          <div class="cs-card"><h3>Owner Involvement</h3><p>4+ hours daily in sales decisions</p></div>
-          <div class="cs-card"><h3>Sales System</h3><p>Sales process automation: 0%</p></div>
-        </div>
+        <ul class="cs-gap__stats reveal">
+          <li><strong>15%</strong><h3>Customer Acquisition</h3><p>Average conversion rate</p></li>
+          <li><strong>60%</strong><h3>Sales Pressure</h3><p>Average sales target attainment</p></li>
+          <li><strong>&lt;20%</strong><h3>Recurring Customers</h3><p>Repeat business rate</p></li>
+          <li><strong>4+ hrs</strong><h3>Owner Involvement</h3><p>Spent daily in sales decisions</p></li>
+          <li><strong>0%</strong><h3>Sales System</h3><p>Sales process automation</p></li>
+        </ul>
       </div>
     </section>
 
@@ -156,12 +156,14 @@
 
     <!-- Page 8 -->
     <section class="sec">
-      <div class="wrap cs-split">
-        <figure class="cs-media cs-media--tall reveal"><img src="images/case-studies/steel/feedback.webp" alt="Two businessmen shaking hands in an office" width="749" height="1124" loading="lazy"></figure>
-        <div class="reveal">
-          <h2 class="h2x">Client <span class="grad">Feedback</span></h2>
-          <blockquote class="cs-quote"><p>"MOTM helped us consistently acquire new customers and generate recurring business. Their process-driven approach reduced daily supervision and stabilized our sales."</p></blockquote>
-          <div class="cs-text"><p>The client's testimonial highlights the core value delivered: <strong>consistency</strong> and <strong>reduced operational burden</strong>. In a business where margins are tight and every customer matters, having a reliable system for growth made all the difference.</p></div>
+      <div class="wrap">
+        <div class="cs-voice reveal">
+          <div class="cs-voice__text">
+            <h2 class="h2x">Client <span class="grad">Feedback</span></h2>
+            <blockquote><p>MOTM helped us consistently acquire new customers and generate recurring business. Their process-driven approach reduced daily supervision and stabilized our sales.</p></blockquote>
+            <p class="cs-voice__note">The client's testimonial highlights the core value delivered: <strong>consistency</strong> and <strong>reduced operational burden</strong>. In a business where margins are tight and every customer matters, having a reliable system for growth made all the difference.</p>
+          </div>
+          <figure><img src="images/case-studies/steel/feedback.webp" alt="Two businessmen shaking hands in an office" width="749" height="1124" loading="lazy"></figure>
         </div>
       </div>
     </section>
@@ -183,10 +185,17 @@
     <!-- Page 10 -->
     <section class="sec">
       <div class="wrap">
-        <div class="cs-cta reveal">
+        <div class="cs-cta cs-cta--ready reveal">
           <div class="cs-cta__text">
             <h2 class="h2x">Ready to Build Your <span class="grad">Sales System?</span></h2>
-            <p>If your business faces similar challenges—unpredictable customer flow, high owner dependency, or inconsistent sales performance—MOTM's approach can help. We specialize in building low-touch, repeatable customer acquisition systems for businesses operating in competitive, margin-sensitive markets.</p>
+            <p>If your business faces similar challenges, MOTM's approach can help.</p>
+            <ul class="cs-cta__signs">
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l5-7 4 5 4-9 5 8"/></svg>Unpredictable customer flow</li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0116 0"/></svg>High owner dependency</li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-6M12 20V5M19 20v-9"/></svg>Inconsistent sales performance</li>
+            </ul>
+            <p>We specialize in building low-touch, repeatable customer acquisition systems for businesses operating in competitive, margin-sensitive markets.</p>
+            <a href="index.html#contact" class="btn btn--teal btn--lg">Discuss Your Marketing &amp; Sales Requirements <span class="arr" aria-hidden="true">→</span></a>
           </div>
           <figure><img src="images/case-studies/steel/cta.webp" alt="A team in a boardroom watching a strategy presentation" width="749" height="1124" loading="lazy"></figure>
         </div>

@@ -4,12 +4,12 @@
 .cs .sec{padding:88px 0}
 .cs .sec--white{background:#fff}
 .cs .sec h2.h2x{margin-bottom:.45em}
-.cs-eyebrow{display:inline-block;margin:0 0 14px;padding:5px 14px;border-radius:999px;background:#f2e6e6;color:#932d1f;font-size:.74rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
-.cs-sub{margin:-.2em 0 .8em;font-family:var(--font-h);font-size:1.25rem;font-weight:600;color:var(--ink)}
+.cs-eyebrow{display:inline-block;margin:0 0 14px;padding:5px 14px;border-radius:999px;background:#f2e6e6;color:#932d1f;font-size:.74rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.cs-sub{margin:-.2em 0 .8em;font-size:1.25rem;color:var(--ink)}
 .cs-lead{max-width:80ch;margin:0 0 36px;font-size:1.08rem;line-height:1.75;color:var(--muted)}
 .cs-text p{color:var(--muted);line-height:1.75}
 .cs-text p:last-child{margin-bottom:0}
-.cs-back{display:inline-flex;align-items:center;gap:8px;margin-bottom:22px;color:var(--muted);font-weight:600;font-size:.94rem;text-decoration:none;transition:color .2s}
+.cs-back{display:inline-flex;align-items:center;gap:8px;margin-bottom:22px;color:var(--muted);font-weight:500;font-size:.94rem;text-decoration:none;transition:color .2s}
 .cs-back:hover{color:#cd3e2d}
 
 /* hero */
@@ -21,12 +21,12 @@
 .cs-hero__grid>div{display:flex;flex-direction:column;align-items:flex-start}
 .cs-hero .cs-back{order:-2;margin-bottom:18px}
 .cs-hero .cs-tags{order:-1;margin-bottom:18px}
-.cs-hero h1{position:relative;max-width:24ch;margin:0;padding-left:20px;font-size:clamp(1.65rem,2.9vw,2.4rem);font-weight:700;line-height:1.2;letter-spacing:-.03em;color:var(--ink);text-wrap:balance}
+.cs-hero h1{position:relative;max-width:24ch;margin:0;padding-left:20px;font-size:clamp(1.65rem,2.9vw,2.4rem);font-weight:700;line-height:1.2;color:var(--ink);text-wrap:balance}
 .cs-hero h1::before{content:"";position:absolute;left:0;top:.18em;bottom:.18em;width:4px;border-radius:4px;background:linear-gradient(180deg,#cd3e2d,#f0875a)}
-.cs-hero h1 .grad{font-weight:800}
-.cs-hero__sub{margin:16px 0 0;padding-left:20px;font-family:var(--font-h);font-size:1.08rem;font-weight:500;font-style:italic;color:var(--muted)}
+.cs-hero h1 .grad{font-weight:700}
+.cs-hero__sub{margin:16px 0 0;padding-left:20px;font-family:var(--font-b);font-size:1.08rem;font-weight:400;font-style:italic;color:var(--muted)}
 .cs-tags{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
-.cs-tags li{padding:5px 12px;border-radius:999px;border:1px solid rgba(205,62,45,.25);background:#fff;color:#932d1f;font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;box-shadow:0 6px 16px -12px rgba(205,62,45,.6)}
+.cs-tags li{padding:5px 12px;border-radius:999px;border:1px solid rgba(205,62,45,.25);background:#fff;color:#932d1f;font-size:.7rem;font-weight:400;letter-spacing:.1em;text-transform:uppercase;box-shadow:0 6px 16px -12px rgba(205,62,45,.6)}
 .cs-tags li:first-child{border-color:transparent;background:linear-gradient(90deg,#cd3e2d,#e8704d);color:#fff}
 .cs-hero__img{position:relative;margin:0;height:clamp(260px,26vw,340px);overflow:hidden;border-radius:24px;box-shadow:0 30px 60px -34px rgba(26,26,26,.55)}
 .cs-hero__img::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(255,255,255,.25);background:linear-gradient(180deg,transparent 60%,rgba(14,14,14,.18))}
@@ -58,14 +58,33 @@
 .cs-card--feature h3{color:#fff;font-size:1.3rem}
 .cs-card--feature p{color:rgba(255,255,255,.92)}
 .cs-card--feature dl{margin:0;display:grid;gap:12px}
-.cs-card--feature dt{display:inline;font-weight:700}
+.cs-card--feature dt{display:inline;font-weight:400}
 .cs-card--feature dd{display:inline;margin:0}
 
 /* numbered cards */
 .cs-num{counter-reset:none;list-style:none;margin:0;padding:0}
 .cs-num .cs-card{padding-top:24px}
 .cs-num .cs-card::before{display:none}
-.cs-num b{display:grid;place-items:center;width:40px;height:40px;margin-bottom:16px;border-radius:12px;background:linear-gradient(135deg,#cd3e2d,#f0875a);color:#fff;font-family:var(--font-h);font-size:1.05rem;font-weight:800}
+.cs-num b{display:grid;place-items:center;width:40px;height:40px;margin-bottom:16px;border-radius:12px;background:linear-gradient(135deg,#cd3e2d,#f0875a);color:#fff;font-family:var(--font-b);font-size:1.05rem;font-weight:400}
+
+/* why the client chose MOTM (EPC): heading beside intro, then photo and reasons in one panel */
+.cs-why__head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 56px;align-items:center;margin-bottom:40px}
+.cs .cs-why__head h2.h2x,.cs-why__head .cs-lead{margin:0}
+.cs-why{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);overflow:hidden;border-radius:28px;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow)}
+.cs-why figure{position:relative;margin:0;min-height:440px}
+.cs-why img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cs-why ul{display:grid;margin:0;padding:16px 44px;list-style:none}
+.cs-why li{display:flex;align-items:center;gap:22px;padding:24px 0}
+.cs-why li+li{border-top:1px solid var(--line)}
+.cs-why h3{margin:0 0 .35em;font-size:1.25rem}
+.cs-why li p{margin:0;color:var(--muted);line-height:1.6;text-wrap:pretty}
+/* --wide (precision components): photo strip on top, four reasons in a row below */
+.cs-why--wide{grid-template-columns:1fr}
+.cs-why--wide figure{min-height:0;height:220px}
+.cs-why--wide ul{grid-template-columns:repeat(4,minmax(0,1fr));padding:36px 8px}
+.cs-why--wide li{flex-direction:column;align-items:flex-start;gap:18px;padding:0 24px}
+.cs-why--wide li+li{border-top:0;border-left:1px solid var(--line)}
+.cs-why--wide h3{font-size:1.15rem}
 
 /* image features (solution) */
 .cs-feats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin:0;padding:0;list-style:none}
@@ -79,7 +98,7 @@
 /* big numbers */
 .cs-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:20px;margin:0;padding:0;list-style:none}
 .cs-stats li{padding:30px 26px;border-radius:22px;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);text-align:center}
-.cs-stats strong{display:block;margin-bottom:12px;font-family:var(--font-h);font-size:clamp(2.6rem,5vw,3.6rem);font-weight:800;line-height:1;letter-spacing:-.04em;background:linear-gradient(95deg,#cd3e2d,#f0875a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cs-stats strong{display:block;margin-bottom:12px;font-family:var(--font-b);font-size:clamp(2.6rem,5vw,3.6rem);font-weight:700;line-height:1;background:linear-gradient(95deg,#cd3e2d,#f0875a);-webkit-background-clip:text;background-clip:text;color:transparent}
 .cs-stats h3{margin:0 0 .4em;font-size:1.1rem;font-weight:700}
 .cs-stats p{margin:0;color:var(--muted);font-size:.96rem;line-height:1.6}
 
@@ -93,11 +112,89 @@
 .cs-card .cs-ico{margin-bottom:16px}
 
 /* quote */
-.cs-quote{position:relative;margin:0 0 28px;padding:34px 34px 34px 38px;border-radius:24px;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);font-family:var(--font-h);font-size:clamp(1.08rem,1.7vw,1.28rem);font-weight:500;line-height:1.6;color:var(--ink)}
+.cs-quote{position:relative;margin:0 0 28px;padding:34px 34px 34px 38px;border-radius:24px;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);font-family:var(--font-b);font-size:clamp(1.08rem,1.7vw,1.28rem);font-weight:400;line-height:1.6;color:var(--ink)}
 .cs-quote::before{content:"\201C";position:absolute;top:-28px;left:24px;font-size:6rem;line-height:1;color:#cd3e2d;font-family:Georgia,serif}
 .cs-quote p{margin:0}
 mark.cs-mark{padding:0 .15em;border-radius:4px;background:#fbd2bd;color:inherit}
 
+
+/* company profile (precision components): story on the left, labelled fact sheet on the right */
+.cs-profile{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:64px;align-items:center}
+.cs-profile .cs-sub{margin:1.4em 0 .6em}
+.cs-profile .cs-text .cs-eyebrow{margin-bottom:14px;color:#932d1f}
+.cs-facts{margin:0;padding:12px 32px;border-radius:28px;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow)}
+.cs-facts>div{position:relative;display:flex;flex-direction:column;justify-content:center;min-height:96px;padding:18px 0 18px 70px}
+.cs-facts>div+div{border-top:1px solid var(--line)}
+.cs-facts .cs-ico{position:absolute;left:0;top:calc(50% - 24px)}
+.cs-facts dt{color:var(--muted);font-size:.95rem;line-height:1.4}
+.cs-facts dd{margin:3px 0 0;color:var(--ink);font-size:1.15rem;line-height:1.4}
+
+/* the core issue (precision components): statement on a dark panel that fades into the photo, explanation in three columns */
+.cs-issue{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);overflow:hidden;border-radius:32px;background:radial-gradient(700px circle at 0% 0%,rgba(205,62,45,.35),transparent 65%),#0e0e0e}
+.cs-issue__text{align-self:center;padding:56px 20px 56px 52px}
+.cs .cs-issue h2.h2x{margin-bottom:.6em;color:#fff}
+.cs-issue h2 .grad{background:linear-gradient(90deg,#e8704d,#f0a57a);-webkit-background-clip:text;background-clip:text}
+.cs-issue__text p{margin:0;color:#fff;font-size:clamp(1.2rem,2vw,1.55rem);line-height:1.5;text-wrap:pretty}
+.cs-issue__text em{font-style:normal;color:#f0a57a}
+.cs-issue figure{position:relative;min-height:400px;margin:0}
+.cs-issue img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;-webkit-mask-image:linear-gradient(90deg,transparent,#000 45%);mask-image:linear-gradient(90deg,transparent,#000 45%)}
+.cs-issue__why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin-top:40px}
+.cs-issue__why h3{margin:0 0 .5em;font-size:1.25rem}
+.cs-issue__why p{margin:0;color:var(--muted);line-height:1.7}
+
+/* the MOTM solution (precision components): intro and photo on the left, results on the right */
+.cs-solve{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:56px}
+.cs-solve__intro{display:flex;flex-direction:column}
+.cs-solve__intro .cs-lead{margin:0 0 28px}
+.cs-solve figure{position:relative;flex:1;min-height:240px;margin:0;overflow:hidden;border-radius:24px}
+.cs-solve img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:100% 50%} /* right end: team member with headset */
+.cs-solve__main{display:flex;flex-direction:column;gap:16px}
+.cs-solve ul{display:grid;flex:1;gap:16px;margin:0;padding:0;list-style:none}
+.cs-solve li{display:grid;grid-template-columns:112px minmax(0,1fr);gap:20px;align-items:center;padding:26px 28px;border-radius:22px;background:#faf4f2}
+.cs-solve strong{font-size:clamp(2.4rem,4vw,3.1rem);font-weight:700;line-height:1;color:#cd3e2d}
+.cs-solve .cs-ico{width:64px;height:64px;border-radius:18px}
+.cs-solve .cs-ico svg{width:32px;height:32px}
+.cs-solve h3{margin:0 0 .35em;font-size:1.2rem;line-height:1.3}
+.cs-solve li p{margin:0;color:var(--muted);line-height:1.6}
+.cs-solve__end{margin:0;padding:24px 28px;border-radius:22px;background:linear-gradient(100deg,#a92f22,#cd3e2d);color:#fff;line-height:1.65}
+
+/* execution framework (precision components): five steps on a connected line, then the focus panel (uses .cs-why) */
+.cs-flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px;margin:28px 0 48px;padding:0;list-style:none}
+.cs-flow li{position:relative}
+.cs-flow li:not(:last-child)::before{content:"";position:absolute;left:56px;right:-24px;top:27px;height:2px;background:#f0a57a}
+.cs-flow span{position:relative;display:grid;place-items:center;width:56px;height:56px;margin-bottom:20px;border-radius:50%;background:#fff;border:2px solid #cd3e2d;color:#cd3e2d;font-size:1.05rem}
+.cs-flow li:last-child span{background:#cd3e2d;color:#fff}
+.cs-flow h4{margin:0 0 .4em;font-family:var(--font-h);font-size:1.12rem;font-weight:700;line-height:1.25;color:var(--navy-900)}
+.cs-flow p{margin:0;color:var(--muted);font-size:.98rem;line-height:1.6}
+.cs-focus figure{min-height:360px}
+.cs-focus__text{align-self:center;padding:44px 48px}
+.cs-focus__text h3{margin:0 0 .6em;font-size:1.5rem}
+.cs-focus__text p{margin:0;color:var(--muted);line-height:1.75}
+.cs-focus__text p+p{margin-top:20px;padding-top:20px;border-top:1px solid var(--line);color:var(--ink)}
+
+/* the challenge (steel): text beside the photo, then the five baseline numbers in one strip */
+.cs-gap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;margin-top:32px}
+.cs-gap .cs-text{align-self:center;font-size:1.08rem}
+.cs-gap figure{position:relative;min-height:360px;margin:0;overflow:hidden;border-radius:24px}
+.cs-gap img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 36%}
+.cs-gap__stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin:40px 0 0;padding:32px 0;list-style:none;border-radius:24px;background:#faf4f2}
+.cs-gap__stats li{padding:4px 24px}
+.cs-gap__stats li+li{border-left:1px solid rgba(205,62,45,.18)}
+.cs-gap__stats strong{display:block;margin-bottom:14px;font-size:clamp(2rem,3.2vw,2.6rem);font-weight:700;line-height:1;color:#cd3e2d;white-space:nowrap}
+.cs-gap__stats h3{margin:0 0 .3em;font-size:1.05rem}
+.cs-gap__stats p{margin:0;color:var(--muted);font-size:.95rem;line-height:1.5}
+
+/* client feedback (steel): photo and a large quote in one panel; text comes first on small screens */
+.cs-voice{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);overflow:hidden;border-radius:28px;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow)}
+.cs-voice figure{position:relative;order:-1;margin:0;min-height:480px}
+.cs-voice img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.cs-voice__text{align-self:center;padding:52px 56px}
+.cs .cs-voice h2.h2x{margin-bottom:.7em}
+.cs-voice blockquote{margin:0}
+.cs-voice blockquote::before{content:"";display:block;width:44px;height:33px;margin-bottom:18px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 33' fill='%23cd3e2d'%3E%3Cpath d='M0 33V19C0 8 6 1 17 0v7c-5 1-8 4-8 9h9v17zM25 33V19C25 8 31 1 42 0v7c-5 1-8 4-8 9h9v17z'/%3E%3C/svg%3E") 0 0/contain no-repeat}
+.cs-voice blockquote p{margin:0;font-size:clamp(1.25rem,2.1vw,1.65rem);line-height:1.45;color:var(--ink);text-wrap:pretty}
+.cs-voice__note{margin:28px 0 0;padding-top:24px;border-top:1px solid var(--line);color:var(--muted);line-height:1.7}
+.cs-voice__note strong{color:#cd3e2d}
 
 /* transformation journey (EPC): dark panel, text left, stages climbing a glowing rail on the right */
 .cs-journey{position:relative;overflow:hidden;isolation:isolate;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center;padding:60px 56px;border-radius:32px;color:rgba(255,255,255,.78);background:radial-gradient(600px circle at 100% 100%,rgba(239,106,44,.32),transparent 60%),radial-gradient(500px circle at 0% 0%,rgba(134,48,15,.5),transparent 60%),#0e0e0e;box-shadow:0 40px 80px -40px rgba(14,14,14,.6)}
@@ -127,15 +224,16 @@ mark.cs-mark{padding:0 .15em;border-radius:4px;background:#fbd2bd;color:inherit}
 .cs-journey__path--detail>li:nth-child(3)>div{border:0;background:linear-gradient(90deg,#cd3e2d,#ef6a2c);box-shadow:0 18px 36px -18px rgba(239,106,44,.8)}
 .cs-journey__path--detail>li:nth-child(3)>div p{color:rgba(255,255,255,.92)}
 
-/* numbered steps (framework) */
-.cs-steps{margin:0;padding:0;list-style:none}
-.cs-steps li{padding:16px 0 18px;border-top:2px solid #f0a57a}
-.cs-steps span{display:block;margin-bottom:4px;color:#cd3e2d;font-size:.8rem;font-weight:800;letter-spacing:.08em}
-.cs-steps h3{margin:0 0 .3em;font-size:1.08rem;font-weight:700}
-.cs-steps p{margin:0;color:var(--muted);font-size:.96rem;line-height:1.6}
-
-/* statement box */
-.cs-statement{margin:0 0 32px;padding:30px 34px;border-radius:22px;background:#fff;border:2px solid #f0a57a;box-shadow:var(--shadow);font-family:var(--font-h);font-size:clamp(1.3rem,2.6vw,1.9rem);font-weight:600;line-height:1.35;letter-spacing:-.02em;color:var(--ink)}
+/* the core truth (precision components): centred statement, photo strip, explanation card overlapping the photo */
+.cs-truth__line{margin:0 auto 40px;color:var(--muted);font-size:clamp(1.3rem,2.7vw,2rem);line-height:1.35;text-align:center;text-wrap:balance}
+.cs-truth__line strong{display:block;color:#cd3e2d}
+.cs .cs-truth h2.h2x{text-align:center}
+.cs-truth figure{height:300px;margin:0;overflow:hidden;border-radius:28px}
+.cs-truth img{display:block;width:100%;height:100%;object-fit:cover}
+.cs-truth__why{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:-72px 40px 0;padding:34px 8px;border-radius:24px;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow)}
+.cs-truth__why p{margin:0;padding:0 26px;color:var(--muted);line-height:1.65}
+.cs-truth__why p+p{border-left:1px solid var(--line)}
+.cs-truth__why p:last-child{color:var(--ink)}
 
 /* closing call to action */
 .cs-cta{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);overflow:hidden;border-radius:32px;background:radial-gradient(700px circle at 0% 0%,rgba(205,62,45,.35),transparent 65%),#0e0e0e;color:rgba(255,255,255,.82)}
@@ -149,6 +247,13 @@ mark.cs-mark{padding:0 .15em;border-radius:4px;background:#fbd2bd;color:inherit}
 .cs-cta figure{margin:0;min-height:320px}
 .cs-cta img{display:block;width:100%;height:100%;object-fit:cover}
 .cs-cta--solo{grid-template-columns:1fr}
+/* --ready (steel): challenges as three tiles; the photo fills whatever height the text needs */
+.cs-cta--ready figure{position:relative}
+.cs-cta--ready img{position:absolute;inset:0;object-position:50% 38%}
+.cs-cta--ready .cs-cta__text>p:last-of-type{margin-bottom:28px}
+.cs-cta__signs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 24px;padding:0;list-style:none}
+.cs-cta__signs li{padding:18px 16px;border-radius:16px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.05);color:#fff;font-size:1rem;line-height:1.35}
+.cs-cta__signs svg{width:26px;height:26px;margin-bottom:12px;fill:none;stroke:#f0a57a;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 
 .cs-more{display:flex;justify-content:center;margin-top:48px}
 
@@ -158,6 +263,42 @@ mark.cs-mark{padding:0 .15em;border-radius:4px;background:#fbd2bd;color:inherit}
   .cs-hero{padding:112px 0 44px;border-radius:0 0 28px 28px}
   .cs-hero__grid,.cs-split{grid-template-columns:1fr;gap:36px}
   .cs-hero__grid{gap:28px}
+  .cs-why__head,.cs-why{grid-template-columns:1fr}
+  .cs-why__head{margin-bottom:28px}
+  .cs-why figure{min-height:0;aspect-ratio:16/10}
+  .cs-why ul{padding:10px 32px}
+  .cs-why--wide figure{aspect-ratio:auto;height:200px}
+  .cs-why--wide ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 0;padding:32px 8px}
+  .cs-why--wide li:nth-child(3){border-left:0}
+  .cs-profile{grid-template-columns:1fr;gap:32px}
+  .cs-issue,.cs-issue__why{grid-template-columns:1fr}
+  .cs-issue__text{padding:40px 32px 12px}
+  .cs-issue figure{min-height:0;aspect-ratio:16/9}
+  .cs-issue img{-webkit-mask-image:linear-gradient(transparent,#000 40%);mask-image:linear-gradient(transparent,#000 40%)}
+  .cs-issue__why{gap:24px;margin-top:32px}
+  .cs-solve{grid-template-columns:1fr;gap:24px}
+  .cs-solve figure{flex:none;min-height:0;height:clamp(180px,34vw,300px)}
+  .cs-flow{grid-template-columns:1fr;gap:0;margin:24px 0 32px}
+  .cs-flow li{display:flex;gap:20px;padding-bottom:26px}
+  .cs-flow li:last-child{padding-bottom:0}
+  .cs-flow li:not(:last-child)::before{left:27px;right:auto;top:56px;bottom:0;width:2px;height:auto}
+  .cs-flow span{flex:none;margin:0}
+  .cs-flow div{padding-top:4px}
+  .cs-focus__text{padding:32px}
+  .cs-truth__line{margin-bottom:28px}
+  .cs-truth figure{height:240px}
+  .cs-truth__why{grid-template-columns:1fr;margin:-56px 24px 0;padding:8px 28px}
+  .cs-truth__why p{padding:20px 0}
+  .cs-truth__why p+p{border-left:0;border-top:1px solid var(--line)}
+  .cs-gap{grid-template-columns:1fr;gap:28px;margin-top:20px}
+  .cs-gap figure{min-height:0;aspect-ratio:16/9}
+  .cs-gap__stats{grid-template-columns:repeat(6,minmax(0,1fr));gap:28px 0;margin-top:28px}
+  .cs-gap__stats li{grid-column:span 2}
+  .cs-gap__stats li:nth-child(n+4){grid-column:span 3}
+  .cs-gap__stats li:nth-child(4){border-left:0}
+  .cs-voice{grid-template-columns:1fr}
+  .cs-voice figure{order:0;min-height:0;aspect-ratio:16/10}
+  .cs-voice__text{padding:36px 32px}
   .cs-split--media-right .cs-media{order:0}
   .cs-hero h1{max-width:30ch}
   .cs-hero__img{height:clamp(200px,32vw,260px)}
@@ -171,6 +312,39 @@ mark.cs-mark{padding:0 .15em;border-radius:4px;background:#fbd2bd;color:inherit}
 @media (max-width:640px){
   .cs-grid--2,.cs-grid--3,.cs-feats{grid-template-columns:1fr}
   .cs-hero{padding-top:100px}
+  .cs-why{border-radius:22px}
+  .cs-why ul{padding:6px 20px}
+  .cs-why li{align-items:flex-start;gap:16px;padding:20px 0}
+  .cs-why h3{font-size:1.1rem}
+  .cs-why--wide figure{height:150px}
+  .cs-why--wide img{object-position:14% 50%} /* centre of this photo is an empty table */
+  .cs-why--wide ul{grid-template-columns:1fr;gap:0;padding:6px 20px}
+  .cs-why--wide li:nth-child(n){flex-direction:row;gap:16px;padding:20px 0;border-left:0}
+  .cs-why--wide li+li{border-top:1px solid var(--line)}
+  .cs-gap__stats{grid-template-columns:1fr;gap:0;padding:6px 20px;border-radius:20px}
+  .cs-gap__stats li:nth-child(n){display:grid;grid-template-columns:112px minmax(0,1fr);grid-column:auto;column-gap:14px;padding:16px 0;border-left:0}
+  .cs-gap__stats li+li{border-top:1px solid rgba(205,62,45,.18)}
+  .cs-gap__stats strong{grid-row:span 2;align-self:center;margin:0}
+  .cs-issue{border-radius:24px}
+  .cs-issue__text{padding:30px 22px 8px}
+  .cs-issue__why h3{font-size:1.15rem}
+  .cs-solve__main,.cs-solve ul{gap:12px}
+  .cs-solve li{grid-template-columns:78px minmax(0,1fr);gap:14px;padding:20px 18px;border-radius:20px}
+  .cs-solve strong{font-size:2.05rem}
+  .cs-solve .cs-ico{width:54px;height:54px;border-radius:16px}
+  .cs-solve .cs-ico svg{width:28px;height:28px}
+  .cs-solve h3{font-size:1.08rem}
+  .cs-solve__end{padding:20px 18px;border-radius:20px}
+  .cs-focus__text{padding:24px 20px}
+  .cs-focus__text h3{font-size:1.3rem}
+  .cs-truth figure{height:200px;border-radius:22px}
+  .cs-truth__why{margin:-44px 12px 0;padding:4px 20px;border-radius:20px}
+  .cs-facts{padding:6px 20px;border-radius:22px}
+  .cs-facts>div{min-height:84px;padding:14px 0 14px 64px}
+  .cs-facts dd{font-size:1.05rem}
+  .cs-voice{border-radius:22px}
+  .cs-voice__text{padding:28px 22px}
+  .cs-voice blockquote::before{width:34px;height:26px;margin-bottom:14px}
   .cs-journey{padding:36px 18px;border-radius:24px}
   .cs-journey__path li{gap:14px;padding-right:0}
   .cs-journey__path::before{left:25px}
@@ -184,9 +358,11 @@ mark.cs-mark{padding:0 .15em;border-radius:4px;background:#fbd2bd;color:inherit}
   .cs-hero__img{height:200px;border-radius:18px}
   .cs-feats img{aspect-ratio:16/10}
   .cs-quote{padding:30px 22px 26px}
-  .cs-statement{padding:24px 22px}
   .cs-banner{margin-bottom:32px;border-radius:18px}
   .cs-cta{border-radius:24px}
+  .cs-cta__signs{grid-template-columns:1fr;gap:10px}
+  .cs-cta__signs li{display:flex;align-items:center;gap:12px;padding:13px 16px}
+  .cs-cta__signs svg{width:22px;height:22px;margin:0}
   .cs-cta .btn{width:100%;justify-content:space-between;white-space:normal;text-align:left}
 }
 @media (prefers-reduced-motion:reduce){.cs-card,.cs-feats li{transition:none}.cs-card:hover,.cs-feats li:hover{translate:none}}
